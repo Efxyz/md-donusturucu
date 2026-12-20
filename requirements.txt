@@ -1,0 +1,5 @@
+# Microsoft MarkItDown yerelden editable olarak kurulur:
+#   pip install -e './vendor/markitdown/packages/markitdown[pdf,docx,pptx,xlsx,xls,outlook,audio-transcription]'
+PySide6>=6.7
+Pillow>=10.0
+pytest>=8.0
